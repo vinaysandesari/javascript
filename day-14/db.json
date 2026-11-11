@@ -1,0 +1,39 @@
+{
+
+    "vehicle":[
+        {
+            "id":"1",
+            "vname":"van",
+            "vtype":"4-whleer"
+
+        },
+
+        {
+            "id":"2",
+            "vname":"NS-200",
+            "vtype":"2-whleer"
+
+        },
+
+        {
+            "id":"3",
+            "vname":"Truck",
+            "vtype":"12-whleer"
+
+        },
+
+        {
+            "id":"4",
+            "vname":"car",
+            "vtype":"4-whleer"
+
+        },
+        {
+            "id":"5",
+            "vname":"Bus",
+            "vtype":"6-whleer"
+
+        }
+
+    ]
+}
